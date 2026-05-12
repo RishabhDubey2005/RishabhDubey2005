@@ -1,9 +1,8 @@
 # 👋 Rishabh Dubey:
 ## Welcome to my GitHub Page:
-  I am currently a student at the [University of Wisconsin-Madison](https://www.wisc.edu/) studying computer science with a minor in economics     analytics.
+  I am currently a student at the [University of Wisconsin-Madison](https://www.wisc.edu/) studying <b>computer science</b> with a minor in <b>economics analytics</b>.
   <br>I am passionate about building new software to improve user experience.
-  <br>I am currently building a small portfolio website and a financial tracking application using economic and stock market data. 
-  <br>I am actively seeking internship roles for Summer 2026. 
+  <br>I am actively seeking internship roles for <b>Summer & Fall 2026</b>. 
   <br>Please reach out to rdubey3@wisc.edu 
 
 
@@ -36,17 +35,18 @@
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)            
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
 # 🔨 Projects:
 Currently Building:
-<li>
-  <ol>Finance Portfoliio Tracker using Stock Market and Economic Data using Java and SpringBoot</ol>
-</li>
+| Projects | Description | Technology | Status |
+| --- | --- | --- | --- |
+| `Portfolio Website` | Portfolio Website hosted on GitHub Pages | React, JavaScript, HTML, CSS3 | In Development |
+| `Finance Portfolio Tracker` | Using real-time Stock Market and Economic Data to determine options to invest in | Java, SpringBoot | TBD |
+| `Supply Chain Project` | TBD | TBD | TBD |
+| `Pandas Project-Based Learning` | Analyzing open-source data and creating a project using Python and Pandas | Python, Pandas, Jupyter Notebook | In Development |
 
-<li>
-  <ol>Portfolio Website using React</ol>
-</li>
 
 # 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rishabhdubey4) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rdubey3@wisc.edu) 
