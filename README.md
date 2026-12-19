@@ -42,7 +42,7 @@
 Currently Building:
 | Projects | Description | Technology | Status |
 | --- | --- | --- | --- |
-| `Portfolio Website` | Portfolio Website hosted on GitHub Pages | React, JavaScript, HTML, CSS3 | In Development |
+| `Portfolio Website` | Portfolio Website hosted on GitHub Pages | React, JavaScript, HTML, CSS3 | Completed |
 | `Finance Portfolio Tracker` | Using real-time Stock Market and Economic Data to determine options to invest in | Java, SpringBoot | TBD |
 | `Supply Chain Project` | TBD | TBD | TBD |
 | `Pandas Project-Based Learning` | Analyzing open-source data and creating a project using Python and Pandas | Python, Pandas, Jupyter Notebook | In Development |
